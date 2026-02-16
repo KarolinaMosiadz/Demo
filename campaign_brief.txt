@@ -1,0 +1,19 @@
+Summer Sale 2026 - Campaign Brief
+
+Product: CloudSync Pro (cloud storage and collaboration platform)
+Target Audience: Small-to-medium business owners and IT managers in Europe
+Campaign Goal: Drive free trial signups during the summer promotion period
+
+Key Messages:
+- 50% off the first 3 months for new business accounts
+- Unlimited storage, real-time collaboration, enterprise-grade security
+- Easy migration from existing cloud providers (Google Drive, Dropbox, OneDrive)
+- 24/7 multilingual support
+
+Tone: Professional yet approachable. Emphasize value and ease of use.
+CTA: "Start your free 14-day trial today"
+
+Constraints:
+- Email subject line: max 60 characters
+- Email body: 150-250 words
+- Must include the discount offer prominently
